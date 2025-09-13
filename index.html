@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Infinite Runner</title>
+    <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui">
+            <div id="score">Score: 0</div>
+            <div id="highScore">High Score: 0</div>
+            <div id="startScreen">
+                <h2>Infinite Runner</h2>
+                <p>Press SPACE to start</p>
+            </div>
+            <div id="gameOver" class="hidden">
+                <h2>Game Over</h2>
+                <p>Your score: <span id="finalScore">0</span></p>
+                <p>High score: <span id="finalHighScore">0</span></p>
+                <p class="restart-instruction">Press SPACE to restart</p>
+            </div>
+        </div>
+    </div>
+    <div class="controls">
+        <p>Press SPACE to jump, DOWN to duck</p>
+    </div>
+    <script src="src/game.js"></script>
+</body>
+</html> 
